@@ -1,20 +1,20 @@
 {
-  "name": "hl7apy",
-  "package": "hl7apy",
-  "version": "1.0.0",
-  "title": "مكتبة hl7apy — مكتبة hl7apy للغة APL للغة APL",
-  "description": "مكتبة hl7apy للغة APL. كلمات عربية للغة APL تلف حزمة hl7apy.",
-  "entry": "hl7apy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "hl7apy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "hl7apy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-hl7apy"
+ "name": "hl7apy",
+ "package": "hl7apy",
+ "version": "1.0.0",
+ "title": "مكتبة hl7apy للغة APL",
+ "description": "مكتبة hl7apy للغة APL. كلمات عربية للغة APL تلف حزمة hl7apy.",
+ "entry": "hl7apy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "hl7apy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "hl7apy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-hl7apy"
 }
